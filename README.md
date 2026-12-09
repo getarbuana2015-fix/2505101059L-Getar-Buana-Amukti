@@ -14,8 +14,10 @@
 Repository ini berisi source code, dokumentasi, dan screenshot hasil praktikum Mobile Programming selama satu semester.
 
 ## Teknologi
+* java
 * Android SDK
 * Android Studio
+* Android Emulator
 
 ## Daftar Praktikum
 
