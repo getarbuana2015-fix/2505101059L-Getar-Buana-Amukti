@@ -7,7 +7,7 @@
 | **Nama** | Getar Buana Amukti |
 | **NIM** | 2505101059L |
 | **Prodi / Kelas** | TIF / 7A |
-| **Mata Kuliah** | Mobile Programming |
+| **Mata Kuliah** | Programming Bergerak|
 | **Tahun Akademik** | 2026/2027 |
 
 ## Deskripsi
