@@ -79,14 +79,6 @@ praktikum-mobile-programming/
 │   ├── screenshots/
 │   │   └── ...
 │   └── [source-code-dan-file-pendukung]
-├── modul-09/
-│   ├── screenshots/
-│   │   └── ...
-│   └── [source-code-dan-file-pendukung]
-├── extras/
-│   ├── screenshots/
-│   │   └── ...
-│   └── [source-code-dan-file-pendukung]
 │
 └── README.md
 ```
