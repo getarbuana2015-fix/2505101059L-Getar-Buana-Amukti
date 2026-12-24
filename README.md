@@ -14,7 +14,7 @@
 Repository ini berisi source code, dokumentasi, dan screenshot hasil praktikum Mobile Programming selama satu semester.
 
 ## Teknologi
-* java
+* java/kotlin
 * Android SDK
 * Android Studio
 * Android Emulator
@@ -31,8 +31,6 @@ Repository ini berisi source code, dokumentasi, dan screenshot hasil praktikum M
 | 06 | Fragment Android | [Folder](./modul-06) |
 | 07 | Database Android | [Folder](./modul-07) |
 | 08 | Web Service Android | [Folder](./modul-08) |
-| 09 | Publikasi Android | [Folder](./modul-09) |
-| Extras | Sensor Android | [Folder](./extras) |
 
 ## Cara Menjalankan Aplikasi
 1. Ekstrak ZIP.
@@ -85,7 +83,7 @@ praktikum-mobile-programming/
 
 ## Catatan
 
-Project ini adalah source project yang dapat dibuka dan dibangun melalui Android Studio.
+Project ini adalah source project yang dapat dibuka dan dibangun melalui Android Studio.APK tidak disertakan karena proses build perlu dilakukan dengan Android SDK/JDK pada komputer pengguna.
 
 ## Referensi
 
