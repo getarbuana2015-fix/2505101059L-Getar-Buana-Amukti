@@ -17,7 +17,7 @@ Repository ini berisi source code, dokumentasi, dan screenshot hasil praktikum M
 * java/kotlin
 * Android SDK
 * Android Studio
-* Android Emulator
+* Android Emulator (Android USB Debugging)
 
 ## Daftar Praktikum
 
